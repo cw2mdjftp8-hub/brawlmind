@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrawlMind — помощник Brawl Stars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="topbar">
+    <div class="logo">BRAWL<span>MIND</span></div>
+    <div class="topbar-label">УМНЫЙ ПОМОЩНИК</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">ТВОЯ ТАКТИКА. ТВОЯ ПОБЕДА.</div>
+        <h1>Выбирай бойца.<br><span>Побеждай умнее.</span></h1>
+        <p>
+          Подбери контрпики против команды соперника
+          и получи рекомендации для победы.
+        </p>
+        <a href="#picker" class="hero-button">Подобрать контрпики</a>
+      </div>
+      <div class="hero-decoration">★</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span class="stat-number">01</span>
+        <span class="stat-label">Выбери режим</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">02</span>
+        <span class="stat-label">Укажи врагов</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">03</span>
+        <span class="stat-label">Получи тактику</span>
+      </div>
+    </section>
+
+    <section class="picker" id="picker">
+      <div class="section-heading">
+        <div class="eyebrow">АНАЛИЗ МАТЧА</div>
+        <h2>Настрой свой бой</h2>
+        <p>Укажи параметры матча и состав команды противника.</p>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="mode">Режим игры</label>
+          <select id="mode">
+            <option value="gem">Захват кристаллов</option>
+            <option value="brawl">Столкновение</option>
+            <option value="ball">Броулбол</option>
+            <option value="heist">Ограбление</option>
+            <option value="hotzone">Горячая зона</option>
+            <option value="knockout">Нокаут</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="map">Карта</label>
+          <select id="map">
+            <option value="open">Открытая</option>
+            <option value="bush">Много кустов</option>
+            <option value="walls">Много препятствий</option>
+            <option value="mixed">Смешанная</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="rank">Уровень игры</label>
+          <select id="rank">
+            <option value="normal">Обычный</option>
+            <option value="high">Высокий</option>
+            <option value="pro">Профессиональный</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="enemy-section">
+        <h3>Кого выбрал противник?</h3>
+        <p>Можно выбрать нескольких бойцов.</p>
+
+        <div class="enemy-grid" id="enemies"></div>
+      </div>
+
+      <button class="analyze-button" id="analyze" type="button">
+        АНАЛИЗИРОВАТЬ МАТЧ
+      </button>
+
+      <div class="results" id="results">
+        <div class="empty-state">
+          <span>⚡</span>
+          <h3>Результаты появятся здесь</h3>
+          <p>Выбери бойцов противника и запусти анализ.</p>
+        </div>
+      </div>
+      
+<div class="history-section">
+  <h3>📚 История анализов</h3>
+  <p>Твои предыдущие подборы бойцов.</p>
+  <div id="historyList"></div>
+  <button id="clearHistory" type="button">
+    Очистить историю
+  </button>
+</div>
+      <div class="security-section">
+  <h2>🔐 Безопасность и конфиденциальность</h2>
+
+  <div class="security-card">
+    <h3>🛡️ Защита личных данных</h3>
+    <p>
+      BrawlMind не запрашивает пароли, номера телефонов
+      и другие личные данные пользователей.
+    </p>
+  </div>
+
+  <div class="security-card">
+    <h3>💾 Локальное хранение</h3>
+    <p>
+      История анализов сохраняется в localStorage
+      браузера на устройстве пользователя.
+    </p>
+  </div>
+
+  <div class="security-card">
+    <h3>🔎 Контроль пользователя</h3>
+    <p>
+      Пользователь может самостоятельно очистить
+      историю анализов в любой момент.
+    </p>
+  </div>
+
+  <div class="security-card">
+    <h3>⚠️ Ограничения</h3>
+    <p>
+      BrawlMind — учебный проект. Он не использует
+      официальный сервер Brawl Stars и не гарантирует
+      победу в игре.
+    </p>
+  </div>
+</div>
+
+    </section>
+
+    <section class="about">
+      <div class="eyebrow">О ПРОЕКТЕ</div>
+      <h2>BrawlMind — твой помощник в бою</h2>
+      <p>
+        Сервис анализирует выбранных противников и предлагает
+        подходящих бойцов для эффективной игры.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="logo">BRAWL<span>MIND</span></div>
+    <p>Учебный проект по информационной безопасности</p>
+  </footer>
+
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
